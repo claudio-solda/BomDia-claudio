@@ -229,7 +229,8 @@
     <button id="btn-irmao" onclick="setAssinatura('irmao')" style="padding:9px 4px;border-radius:50px;border:1.5px solid #4f8ef7;background:#4f8ef7;color:#fff;font-size:12px;cursor:pointer;font-weight:bold">🙏 Irmão Claudio</button>
     <button id="btn-kimberly" onclick="setAssinatura('kimberly')" style="padding:9px 4px;border-radius:50px;border:1.5px solid #2a5aaa;background:#1a3a7a;color:#7aabff;font-size:12px;cursor:pointer">👨‍👧 Kimberly</button>
     <button id="btn-priscila" onclick="setAssinatura('priscila')" style="padding:9px 4px;border-radius:50px;border:1.5px solid #2a5aaa;background:#1a3a7a;color:#7aabff;font-size:12px;cursor:pointer">❤️ Priscila</button>
-    <button id="btn-iasmim" onclick="setAssinatura('iasmim')" style="grid-column:1/-1;padding:9px 4px;border-radius:50px;border:1.5px solid #2a5aaa;background:#1a3a7a;color:#7aabff;font-size:12px;cursor:pointer">🌸 Iasmim</button>
+    <button id="btn-iasmim" onclick="setAssinatura('iasmim')" style="padding:9px 4px;border-radius:50px;border:1.5px solid #2a5aaa;background:#1a3a7a;color:#7aabff;font-size:12px;cursor:pointer">🌸 Iasmim</button>
+    <button id="btn-gustavo" onclick="setAssinatura('gustavo')" style="padding:9px 4px;border-radius:50px;border:1.5px solid #2a5aaa;background:#1a3a7a;color:#7aabff;font-size:12px;cursor:pointer">🤝 Gustavo</button>
   </div>
   <button class="btn-new" onclick="proximaMensagem()">
       🔄 Nova mensagem
@@ -422,7 +423,7 @@ const TEMAS = [
 let indexAtual = -1;
 
 function getMensagens() {
-  if (assinatura === 'claudio' || assinatura === 'iasmim') return mensagensGerais;
+  if (assinatura === 'claudio' || assinatura === 'iasmim' || assinatura === 'gustavo') return mensagensGerais;
   if (assinatura === 'kimberly') return mensagensKimberly;
   if (assinatura === 'priscila') return mensagensPriscila;
   return mensagensBiblicas;
@@ -576,7 +577,7 @@ let assinatura = 'irmao';
 
 function setAssinatura(tipo) {
   assinatura = tipo;
-  ['claudio', 'irmao', 'kimberly', 'priscila', 'iasmim'].forEach(t => {
+  ['claudio', 'irmao', 'kimberly', 'priscila', 'iasmim', 'gustavo'].forEach(t => {
     const btn = document.getElementById('btn-' + t);
     const ativo = t === tipo;
     btn.style.background = ativo ? '#4f8ef7' : '#1a3a7a';

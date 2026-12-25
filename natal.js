@@ -1,6 +1,7 @@
 // Mensagens de Natal: lista e sorteio separados das mensagens do dia a dia
 (function(){
 const NATAL = {
+ "gustavo": ["Feliz Natal, Gustavo! É uma alegria ter você na nossa família.", "“O Senhor te abençoe e te guarde” (Números 6:24). Um Natal de muita paz!", "Genro querido, que Deus ilumine seus planos e seus caminhos.", "Que seu Natal tenha mesa farta, boas risadas e gente querida por perto.", "“Entrega o teu caminho ao Senhor” (Salmos 37:5). Que 2027 seja abençoado!", "Gustavo, obrigado pelo carinho. Que você receba tudo em dobro. Feliz Natal!"],
  "irmao": [
   "Feliz Natal, irmão! “Na cidade de Davi, vos nasceu hoje o Salvador, que é Cristo, o Senhor” (Lucas 2:11).",
   "“Porque um menino nos nasceu, um filho se nos deu” (Isaías 9:6). Que o Príncipe da Paz reine no seu lar.",
@@ -93,7 +94,7 @@ desenharCena = function(msg, tema){
 
 compartilhar = function(){
   if (!natal) return orig.enviar();
-  const nomes = { irmao: 'Irmão Claudio 🙏', kimberly: 'Papai ❤️', iasmim: 'Tio Claudio ❤️', priscila: 'Seu amor ❤️', claudio: 'Claudio 😊' };
+  const nomes = { irmao: 'Irmão Claudio 🙏', kimberly: 'Papai ❤️', iasmim: 'Tio Claudio ❤️', priscila: 'Seu amor ❤️', gustavo: 'Claudio 😊', claudio: 'Claudio 😊' };
   const lista = getMensagens();
   const texto = `🎄 *Feliz Natal!* 🎄\n\n${lista[indexAtual % lista.length].frase}\n\n✨ _Enviado com carinho por ${nomes[assinatura]}_`;
   const abrir = () => window.open('https://wa.me/?text=' + encodeURIComponent(texto), '_blank');
